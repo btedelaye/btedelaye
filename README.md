@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Bizuayhu Shimekaw Tedelaye 👋
 
-<!--
-**btedelaye/btedelaye** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Public health epidemiologist (MPH, PhD candidate – UNISA) working with the **World Health Organization** in Ethiopia on disease surveillance, outbreak response and health emergency preparedness.
 
-Here are some ideas to get you started:
+### 🔭 What I work on
+- Outbreak surveillance and response (polio, measles, cholera, dengue, CCHF, COVID-19)
+- Public Health Emergency Management (PHEM) and incident management support
+- Immunization and vaccine-preventable disease (VPD) surveillance
+- Dashboards, GIS mapping and data analysis to support public health decisions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools
+R · Python · DHIS2 · Power BI · Tableau · Looker Studio · QGIS · Excel
+
+### 📚 Research
+- Pertussis outbreak investigation in South Gondar Zone, Ethiopia (2023)
+- Doctoral research on measles vaccination gaps in Ethiopia
+
+### 📫 Connect
+- ORCID: https://orcid.org/YOUR-ORCID-ID
+- LinkedIn: https://www.linkedin.com/in/your-name
+- Email: fbizuayhu@gmail.com
