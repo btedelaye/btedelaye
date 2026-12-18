@@ -12,8 +12,10 @@ Public health epidemiologist (MPH, PhD candidate – UNISA) working with the **W
 R · Python · DHIS2 · Power BI · Tableau · Looker Studio · QGIS · Excel
 
 ### 📚 Research
+-Spatial clustering and temporal changes in measles vaccination gaps in Ethiopia: evidence from five Ethiopian demographic and health surveys, 2000-2024/25
 - Pertussis outbreak investigation in South Gondar Zone, Ethiopia (2023)
-- Doctoral research on measles vaccination gaps in Ethiopia
+- Prevalence and Correlates of Exchanging Sex for Money (Gift), among Private College Students in Bahir Dar City, Northwest Ethiopia
+- Prevalence and associated factors of sexual violence among private college female students in Bahir Dar city, North Western Ethiopia
 
 ### 📫 Connect
 - ORCID: https://orcid.org/YOUR-ORCID-ID
